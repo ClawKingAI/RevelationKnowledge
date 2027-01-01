@@ -1,0 +1,10 @@
+{
+  "name": "revelation-knowledge",
+  "title": "RevelationKnowledge",
+  "description": "Lesson PDFs and a final exam study guide for the International School of the Word course The Book of Revelation: Breaking the Apocalypse Code.",
+  "version": null,
+  "repository": "https://github.com/ClawKingAI/RevelationKnowledge",
+  "owner": "ClawKingAI",
+  "discover_skills": true,
+  "skills": []
+}

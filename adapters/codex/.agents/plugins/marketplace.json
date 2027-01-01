@@ -1,0 +1,20 @@
+{
+  "name": "revelation-knowledge-marketplace",
+  "interface": {
+    "displayName": "RevelationKnowledge"
+  },
+  "plugins": [
+    {
+      "name": "revelation-knowledge",
+      "source": {
+        "source": "local",
+        "path": "./"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
+    }
+  ]
+}

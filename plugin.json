@@ -1,0 +1,6 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "revelation-knowledge",
+  "description": "Lesson PDFs and a final exam study guide for the International School of the Word course The Book of Revelation: Breaking the Apocalypse Code.",
+  "repository": "https://github.com/ClawKingAI/RevelationKnowledge"
+}
